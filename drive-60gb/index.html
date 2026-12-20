@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junta varias cuentas de Google Drive en un solo panel: 4 cuentas son 60 GB · Proyecto Software</title>
+<meta name="description" content="Instala 9Drive con Docker y usa el espacio gratis de varias cuentas como si fuera una sola. Marca cada paso cuando lo termines.">
+<link rel="icon" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guia.css?v=3">
+</head>
+<body data-slug="drive-60gb">
+<div class="topbar"><div class="topbar-in">
+  <img src="/assets/logo.png" alt="Proyecto Software"><span class="brand">Proyecto Software</span>
+  <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="pbar"><i id="pfill"></i></div>
+  <span class="count" id="pcount">0 de 5 pasos</span>
+</div></div>
+
+<header class="hero">
+  <svg class="circuit" viewBox="0 0 600 560" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <path d="M600 60H420l-40 40H260"/><path d="M600 150H480l-30 30H330l-40 40"/><path d="M600 250H500l-50 50H380"/>
+    <path d="M600 350H440l-40 40H300l-50 50H160"/><path d="M600 450H520l-40 40H360"/><path d="M600 520H400"/>
+    <circle cx="260" cy="100" r="7"/><circle cx="290" cy="220" r="7"/><circle cx="380" cy="300" r="7"/><circle cx="160" cy="440" r="7"/><circle cx="360" cy="490" r="7"/>
+  </svg>
+  <div class="hero-in">
+    <span class="badge"><img src="/assets/logo.png" alt=""> Guía de Proyecto Software</span>
+    <h1>Junta varias cuentas de Google Drive en un solo panel: 4 cuentas son 60 GB</h1>
+    <p class="lead">Instala 9Drive con Docker y usa el espacio gratis de varias cuentas como si fuera una sola. Marca cada paso cuando lo termines.</p>
+    <div class="meta"><div><small>Tiempo</small><strong>30 minutos</strong></div><div><small>Programa</small><strong>9Drive</strong></div><div><small>Nivel</small><strong>Avanzado</strong></div></div>
+    <div class="btns">
+      <a class="btn main" href="#paso-1">Empezar la guía</a>
+      <a class="btn ghost" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a>
+    </div>
+  </div>
+</header>
+
+<section class="before"><div class="before-in">
+  <h2>Antes de empezar</h2>
+  <ul><li>Docker instalado en tu computador.</li><li>Git instalado.</li><li>Cuentas de Google Drive (cada una trae 15 GB gratis).</li></ul>
+</div></section>
+
+<main class="steps" id="steps">
+  <div class="track" aria-hidden="true"><i id="tfill"></i></div>
+  <section class="step" id="paso-1"><div class="node"><span>1</span></div><h3>Descarga el proyecto</h3><div class="cols"><div class="txt"><p>Abre <a href="https://github.com/zenhosta/9drive" target="_blank" rel="noopener"><b>github.com/zenhosta/9drive</b></a> (el proyecto oficial). Luego, en una terminal, ejecuta <b>git clone https://github.com/zenhosta/9drive.git</b> y entra a la carpeta.</p><div class="tip">Sigue el orden de los pasos y no te saltes ninguno.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 1 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>⬇️</em>git clone https://github.com/zenhosta/9drive.git</div></div></div></div></section><section class="step" id="paso-2"><div class="node"><span>2</span></div><h3>Prepara la configuración</h3><div class="cols"><div class="txt"><p>Copia el archivo de ejemplo con el nombre .env. En PowerShell: <b>Copy-Item .env.docker.example .env</b>.</p><div class="tip">Sigue el orden de los pasos y no te saltes ninguno.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 2 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>📝</em>Copy-Item .env.docker.example .env</div></div></div></div></section><section class="step" id="paso-3"><div class="node"><span>3</span></div><h3>Arráncalo con Docker</h3><div class="cols"><div class="txt"><p>Ejecuta <b>docker compose up -d --build</b>. La base de datos viene incluida.</p><div class="tip">La primera vez tarda unos minutos.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 3 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>🐳</em>docker compose up -d --build</div></div></div></div></section><section class="step" id="paso-4"><div class="node"><span>4</span></div><h3>Conecta tus cuentas de Google</h3><div class="cols"><div class="txt"><p>Crea las credenciales de Google Cloud que explica el repositorio y agrega cada cuenta de Drive desde el panel.</p><div class="tip">La primera cuenta que crees será la administradora.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 4 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>🔗</em>Panel &gt; Conectar cuenta de Drive</div></div></div></div></section><section class="step" id="paso-5"><div class="node"><span>5</span></div><h3>Sube tus archivos</h3><div class="cols"><div class="txt"><p>Sube archivos y ordénalos en carpetas virtuales. 9Drive elige solo el Drive con más espacio libre.</p><div class="tip">Es la alternativa gratis a MultCloud.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 5 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>☁️</em>Subir y ordenar</div></div></div></div></section>
+</main>
+
+<section class="fail"><div class="fail-in">
+  <h2>¿Algo no te funcionó?</h2>
+  <ol><li>Si algo falla, mira los registros con: docker compose logs -f backend.</li><li>El repositorio trae el paso a paso de Google Cloud con capturas.</li><li>Cuéntame en un comentario qué mensaje te sale y te ayudo.</li></ol>
+</div></section>
+
+<section class="done" id="done"><div class="done-in">
+  <h2>Terminaste la guía</h2><p>Ya tienes tu panel de almacenamiento.</p>
+  <a class="btn dark" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a>
+</div></section>
+
+<section class="cta" id="tienda">
+  <svg class="circuit" viewBox="0 0 500 500" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M500 80H380l-40 40H220"/><path d="M500 200H420l-40 40H280"/><path d="M500 330H360l-40 40H200"/><circle cx="220" cy="120" r="7"/><circle cx="280" cy="240" r="7"/><circle cx="200" cy="370" r="7"/></svg>
+  <div class="cta-in">
+    <div>
+      <h2>¿Necesitas Office, Windows o AutoCAD originales?</h2>
+      <p class="lead2">En nuestra tienda encuentras licencias originales y mantenimiento para tu computador.</p>
+      <ul><li><i>✓</i>Licencias originales de Office, Windows y AutoCAD</li><li><i>✓</i>Mantenimiento para tu computador</li><li><i>✓</i>Soporte en español</li></ul>
+      <a class="btn main big" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a>
+      <p class="note2">Te llevamos directo a nuestra tienda oficial.</p>
+    </div>
+    <div class="shopcard">
+      <img src="/assets/logo.png" alt="Proyecto Software">
+      <h3>Tienda Proyecto Software</h3>
+      <p>Programas originales para tu trabajo</p>
+      <div class="chips"><span>Office</span><span>AutoCAD</span><span>Adobe PDF</span></div>
+    </div>
+  </div>
+</section>
+<div class="stickybar" id="sticky"><div class="in"><b>¿Necesitas Office, Windows o AutoCAD originales?</b><a class="btn main" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a></div></div>
+
+<footer><div class="in"><span>Proyecto Software · Tutoriales de Windows</span>
+<span><a href="https://www.instagram.com/proyecto.software" target="_blank" rel="noopener">@proyecto.software</a></span></div></footer>
+
+<script src="/assets/guia.js?v=3" defer></script>
+</body>
+</html>
