@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conecta Claude a WhatsApp Business con el conector oficial de Meta · Proyecto Software</title>
+<meta name="description" content="Conecta Claude (o ChatGPT) al conector oficial de Meta para crear plantillas, configurar tu número y probar mensajes de WhatsApp Business. Marca cada paso cuando lo termines.">
+<link rel="icon" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/guia.css?v=3">
+</head>
+<body data-slug="claude-whatsapp">
+<div class="topbar"><div class="topbar-in">
+  <img src="/assets/logo.png" alt="Proyecto Software"><span class="brand">Proyecto Software</span>
+  <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="pbar"><i id="pfill"></i></div>
+  <span class="count" id="pcount">0 de 5 pasos</span>
+</div></div>
+
+<header class="hero">
+  <svg class="circuit" viewBox="0 0 600 560" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <path d="M600 60H420l-40 40H260"/><path d="M600 150H480l-30 30H330l-40 40"/><path d="M600 250H500l-50 50H380"/>
+    <path d="M600 350H440l-40 40H300l-50 50H160"/><path d="M600 450H520l-40 40H360"/><path d="M600 520H400"/>
+    <circle cx="260" cy="100" r="7"/><circle cx="290" cy="220" r="7"/><circle cx="380" cy="300" r="7"/><circle cx="160" cy="440" r="7"/><circle cx="360" cy="490" r="7"/>
+  </svg>
+  <div class="hero-in">
+    <span class="badge"><img src="/assets/logo.png" alt=""> Guía de Proyecto Software</span>
+    <h1>Conecta Claude a WhatsApp Business con el conector oficial de Meta</h1>
+    <p class="lead">Conecta Claude (o ChatGPT) al conector oficial de Meta para crear plantillas, configurar tu número y probar mensajes de WhatsApp Business. Marca cada paso cuando lo termines.</p>
+    <div class="meta"><div><small>Tiempo</small><strong>20 minutos</strong></div><div><small>Programa</small><strong>WhatsApp Business Tools MCP</strong></div><div><small>Nivel</small><strong>Intermedio</strong></div></div>
+    <div class="btns">
+      <a class="btn main" href="#paso-1">Empezar la guía</a>
+      <a class="btn ghost" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a>
+    </div>
+  </div>
+</header>
+
+<section class="before"><div class="before-in">
+  <h2>Antes de empezar</h2>
+  <ul><li>Un cliente compatible actualizado: Claude Code, Claude Desktop, ChatGPT o Codex.</li><li>Ser administrador de un negocio en Meta (rol de administración).</li><li>Una app con WhatsApp de la que seas administrador, conectada a ese negocio.</li><li>Haber aceptado los términos de la API en la nube de WhatsApp Business.</li></ul>
+</div></section>
+
+<main class="steps" id="steps">
+  <div class="track" aria-hidden="true"><i id="tfill"></i></div>
+  <section class="step" id="paso-1"><div class="node"><span>1</span></div><h3>Entiende qué hace</h3><div class="cols"><div class="txt"><p>Meta lanzó un conector oficial (MCP) que permite a tu asistente de IA crear plantillas de mensajes, registrar números, configurar webhooks y enviar mensajes de prueba.</p><div class="tip">Está en beta: las herramientas pueden cambiar y se activa de forma gradual.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 1 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>💡</em>Conector oficial de Meta (beta)</div></div></div></div></section><section class="step" id="paso-2"><div class="node"><span>2</span></div><h3>Entra a la documentación oficial</h3><div class="cols"><div class="txt"><p>Abre <a href="https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp" target="_blank" rel="noopener"><b>developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp</b></a>. Ahí están los requisitos y la dirección del servidor.</p><div class="tip">Usa solo esta página oficial para copiar la dirección.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 2 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>🔎</em>developers.facebook.com › documentation › mcp</div></div></div></div></section><section class="step" id="paso-3"><div class="node"><span>3</span></div><h3>Agrega el servidor a tu cliente</h3><div class="cols"><div class="txt"><p>En tu cliente agrega un servidor llamado <b>WhatsApp Business Tools</b> con la dirección <b>https://mcp.facebook.com/whatsapp_business_tools</b> y entra con tu cuenta de Meta.</p><div class="tip">No necesitas crear una app ni un ID de cliente para conectar el servidor.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 3 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>🔌</em>https://mcp.facebook.com/whatsapp_business_tools</div></div></div></div></section><section class="step" id="paso-4"><div class="node"><span>4</span></div><h3>Comprueba la conexión</h3><div class="cols"><div class="txt"><p>Pide a tu asistente: «Lista los negocios que administro en WhatsApp». Si te muestra tus negocios, está funcionando.</p><div class="tip">Si aparece un error de permisos, el mensaje te dice qué falta.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 4 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>✅</em>Lista mis negocios de WhatsApp</div></div></div></div></section><section class="step" id="paso-5"><div class="node"><span>5</span></div><h3>Pide tu primera prueba</h3><div class="cols"><div class="txt"><p>Por ejemplo: «Crea una plantilla de aviso de envío» o «Lista mis plantillas aprobadas». Antes de enviar, el asistente te pide confirmación.</p><div class="tip">Es para configurar y probar, no para envíos masivos.</div><button class="check" type="button" aria-pressed="false"><span class="box">✓</span>Paso 5 listo</button></div><div class="vis" aria-hidden="true"><div class="win"><div class="note"><em>💬</em>Crear plantilla de prueba</div></div></div></div></section>
+</main>
+
+<section class="fail"><div class="fail-in">
+  <h2>¿Algo no te funcionó?</h2>
+  <ol><li>Si el servidor no aparece, puede que aún no esté disponible para tu cuenta: Meta lo activa de forma gradual.</li><li>Si pide permisos, revisa que seas administrador del negocio y de la app, y que hayas aceptado los términos.</li><li>Cuéntame en un comentario qué mensaje te sale y te ayudo.</li></ol>
+</div></section>
+
+<section class="done" id="done"><div class="done-in">
+  <h2>Terminaste la guía</h2><p>Ya sabes cómo empezar con WhatsApp y Claude.</p>
+  <a class="btn dark" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a>
+</div></section>
+
+<section class="cta" id="tienda">
+  <svg class="circuit" viewBox="0 0 500 500" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M500 80H380l-40 40H220"/><path d="M500 200H420l-40 40H280"/><path d="M500 330H360l-40 40H200"/><circle cx="220" cy="120" r="7"/><circle cx="280" cy="240" r="7"/><circle cx="200" cy="370" r="7"/></svg>
+  <div class="cta-in">
+    <div>
+      <h2>¿Necesitas Office, Windows o AutoCAD originales?</h2>
+      <p class="lead2">En nuestra tienda encuentras licencias originales y mantenimiento para tu computador.</p>
+      <ul><li><i>✓</i>Licencias originales de Office, Windows y AutoCAD</li><li><i>✓</i>Mantenimiento para tu computador</li><li><i>✓</i>Soporte en español</li></ul>
+      <a class="btn main big" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a>
+      <p class="note2">Te llevamos directo a nuestra tienda oficial.</p>
+    </div>
+    <div class="shopcard">
+      <img src="/assets/logo.png" alt="Proyecto Software">
+      <h3>Tienda Proyecto Software</h3>
+      <p>Programas originales para tu trabajo</p>
+      <div class="chips"><span>Office</span><span>AutoCAD</span><span>Adobe PDF</span></div>
+    </div>
+  </div>
+</section>
+<div class="stickybar" id="sticky"><div class="in"><b>¿Necesitas Office, Windows o AutoCAD originales?</b><a class="btn main" href="https://proyecto-software-2.myshopify.com/">Ir a la tienda</a></div></div>
+
+<footer><div class="in"><span>Proyecto Software · Tutoriales de Windows</span>
+<span><a href="https://www.instagram.com/proyecto.software" target="_blank" rel="noopener">@proyecto.software</a></span></div></footer>
+
+<script src="/assets/guia.js?v=3" defer></script>
+</body>
+</html>
